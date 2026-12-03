@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skills | Zachary Limbo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="mark" href="index.html"><i>ZL</i>Zachary Limbo</a>
+  <div class="links"><a href="work.html">Work</a><a href="skills.html" class="on" aria-current="page">Skills</a><a href="education.html">Education</a><a href="#contact">Contact</a></div>
+</div></nav>
+<header class="band pagehead"><div class="wrap"><p class="role">Zachary Josh Limbo</p><h1>Tech stack</h1><p class="lead">Languages, platforms and the infrastructure skills behind the work.</p></div></header><section class="band" id="stack"><div class="wrap">
+  <div class="sec-head" style="display:none">
+    <h2>Tech stack</h2>
+    <p class="lead">Languages, platforms and the infrastructure skills behind the work.</p>
+  </div>
+  <table class="bom">
+    <thead><tr><th>Category</th><th>Technologies and skills</th></tr></thead>
+    <tbody id="bom"></tbody>
+  </table>
+</div></section>
+<footer class="foot" id="contact"><div class="wrap">
+  <div class="fl">
+    <p class="fname">Contact</p>
+    <ul class="clist">
+      <li><span>Email</span><a href="mailto:zjaylimbo@gmail.com">zjaylimbo@gmail.com</a><button class="mini" type="button" data-copy="zjaylimbo@gmail.com">Copy</button></li>
+      <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/zacharylimbo">linkedin.com/in/zacharylimbo</a></li>
+      <li><span>Based in</span><b>San Pedro City, Laguna, Philippines</b></li>
+    </ul>
+    <p class="copied" aria-live="polite"></p>
+  </div>
+  <p class="copy">&copy; 2026 Zachary Josh Limbo</p>
+</div></footer>
+<script src="main.js"></script>
+<script>
+{
+const B=[
+ ["Languages","Python, JavaScript (Node.js), VBA, PowerShell, SQL"],
+ ["Automation and data","Desktop application development, Power Automate, OCR, PDF and Excel data extraction, REST API integration, Windows Task Scheduler"],
+ ["Web and backend","FastAPI, Node.js, PostgreSQL, MySQL, SQLite, HTML, CSS, WordPress"],
+ ["Microsoft 365","SharePoint Online, Exchange and Outlook, Teams, OneDrive, Excel"],
+ ["IT support and infrastructure","Windows 10 and 11, hardware diagnostics, networking, printers, endpoint security, backup and recovery"],
+ ["Web and SEO","On-page and local SEO, Google Analytics, Google Search Console"],
+ ["AI tools","ChatGPT, Claude, DeepSeek"]
+];
+document.getElementById('bom').innerHTML=B.map(([a,b])=>`<tr><td>${esc(a)}</td><td><div class="chips">${b.split(', ').map(x=>`<span class="chip">${esc(x)}</span>`).join('')}</div></td></tr>`).join('');
+
+
+}
+</script>
+</body>
+</html>
